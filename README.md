@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Kansas
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Kansas, United States, which global-law reads at `united-states/kansas-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Kansas, United States, which global-law reads at `united-states/kansas/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Kansas in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 9,007 decisions from 1895-03-19 to the end of the source (Kan. App. 2d, Kan. App., P.3d, S.W.2d).
